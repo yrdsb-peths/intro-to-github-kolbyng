@@ -1,4 +1,4 @@
 public class Dog {
-    String breed;
-    int age;
+    String breed = "Pom";
+    int age = 10;
 }
